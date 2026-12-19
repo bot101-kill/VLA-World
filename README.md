@@ -11,10 +11,6 @@ A reproducible, simulation-first study of language-conditioned robot actions and
 3. Does an action-conditioned latent dynamics model improve candidate action selection over a policy/action head alone?
 4. What transfers between two action-space configurations when each is explicitly conditioned and evaluated separately?
 
-## Scope and honesty
-
-This repository is **not** a claim of a production-ready robot controller or state-of-the-art result. Start with a single simulator/task suite and one embodiment. Add a second action-space configuration only after the first has a reliable baseline. Do not describe simulated results as real-robot performance. Cite the exact dataset, model, simulator version, licenses, split, and baseline used in every report.
-
 ## Proposed system
 
 ```text
@@ -85,21 +81,9 @@ At present, the smoke test only validates model shapes and training mechanics; i
 | Action-conditioned world model | TODO | TODO | TODO | TODO |
 
 ## Ablations to run
-
 1. Frozen backbone vs. LoRA fine-tuning.
 2. Single-step action vs. chunked action prediction (e.g. horizons 1, 4, 8).
 3. World-model loss weight (0, low, medium) and action-selection scoring.
 4. Data mixture / weighting, with a fixed evaluation split.
 5. Embodiment conditioning vs. separate per-embodiment heads, once two validated action configurations exist.
 
-## Limitations and safety
-
-This is an academic simulation project. It is not validated for deployment on physical robots. Learned action predictions may be unsafe or fail under distribution shift; real-world use requires hardware-specific calibration, safety constraints, supervised testing, and expert oversight. Performance depends on dataset quality, simulator fidelity, and task split.
-
-## Citation and acknowledgements
-
-TODO: list all papers, pretrained models, benchmark/data sources, software dependencies, licenses, and any borrowed code. Follow each source's citation and use terms.
-
-## Author
-
-TODO: your name, institution, contact, and project status.
